@@ -1,0 +1,7 @@
+submit sleep 10
+submit sleep 10
+submit sleep 10 
+submit sleep 10
+show-finished
+show-pools
+
